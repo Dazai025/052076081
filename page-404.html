@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <meta name="description" content="">
+        <meta name="author" content="">
+
+        <title>Page Not Found | Bootstrap 5 Theme</title>
+
+        <!-- CSS FILES -->        
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+
+        <link href="css/bootstrap-icons.css" rel="stylesheet">
+
+        <link href="css/tooplate-clean-work.css" rel="stylesheet">
+        
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+          <style>
+      
+           .cpu-compare-card img,
+          #result img {
+            width: 250px;
+            height: auto;
+          }
+          
+          .cpu-compare-card p {
+            font-size: 0.9rem;
+          }
+
+          #cpuChart {
+            max-width: 300px;
+            margin: 0 auto;
+          }
+          
+        </style>
+
+        
+<!--
+
+Tooplate 2132 Clean Work
+
+https://www.tooplate.com/view/2132-clean-work
+
+Free Bootstrap 5 HTML Template
+
+-->
+
+    </head>
+    
+    <body>
+
+        <header class="site-header">
+            <div class="container">
+                <div class="row">
+                    
+                    <div class="col-lg-12 col-12 d-flex flex-wrap">
+                        <p class="d-flex me-4 mb-0">
+                            <i class="bi-house-fill me-2"></i>
+                            COMPARE
+                        </p>
+
+                
+
+                        <p class="site-header-icon-wrap text-white d-flex mb-0 ms-auto">
+                            <i class="site-header-icon bi-whatsapp me-2"></i>
+
+                            <a href="tel: 065-483-6093" class="text-white">
+                                065 483 6093
+                            </a>
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </header>
+
+       <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+            
+                    <span class="ms-2">Compare CPU</span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link active" href="page-404.html" >Compare</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link " href="about.html">About Us</a>
+                        </li>
+
+                
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+
+                        
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+
+        <main>
+
+            <section class="banner-section d-flex justify-content-center align-items-end">
+                <div class="section-overlay"></div>
+
+                <div class="container">
+                    <div class="row">
+
+                        <div class="col-lg-7 col-12">
+                            <h1 class="text-white mb-lg-0">Compare</h1>
+                        </div>
+
+                        <div class="col-lg-4 col-12 d-flex justify-content-lg-end align-items-center ms-auto">
+                            <nav aria-label="breadcrumb">
+                                <ol class="breadcrumb justify-content-center">
+                                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+
+                                    <li class="breadcrumb-item active" aria-current="page">Compare</li>
+                                </ol>
+                            </nav>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+         
+        
+            <section class="section-padding">
+        <div class="container">
+          <div class="row">
+        <div class="contact-info bg-white shadow-lg">
+            <div class="col-12 text-center mb-5">
+              <h2 class="mb-3">เปรียบเทียบ CPU Intel</h2>
+              <p>เลือก CPU ที่ต้องการเปรียบเทียบเพื่อดูข้อมูลและกราฟสเปก</p>
+            </div>
+            <div class="col-12 d-flex justify-content-center mb-4">
+              <select id="cpu1" class="form-select w-auto me-2">
+                <option value="i3">Intel Core i3-12100f</option>
+                <option value="i313">Intel Core i3-13100</option>
+                <option value="i314">Intel Core i3-14100</option>
+                <option value="i5">Intel Core i5-12400f</option>
+                <option value="i513">Intel Core i5-13400f</option>
+                <option value="i514">Intel Core i5-14600k</option>
+                <option value="i7">Intel Core i7-12700k</option>
+                <option value="i713">Intel Core i7-13700k</option>
+                <option value="i714">Intel Core i7-14700k</option>
+                <option value="i9">Intel Core i9-12900k</option>
+                <option value="i913">Intel Core i9-13900k</option>
+                <option value="i914">Intel Core i9-14900k</option>
+              </select>
+              <span class="align-self-center mx-2">vs</span>
+              <select id="cpu2" class="form-select w-auto me-2">
+                <option value="i3">Intel Core i3-12100f</option>
+                <option value="i313">Intel Core i3-13100</option>
+                <option value="i314">Intel Core i3-14100</option>
+                <option value="i5">Intel Core i5-12400f</option>
+                <option value="i513">Intel Core i5-13400f</option>
+                <option value="i514">Intel Core i5-14600k</option>
+                <option value="i7">Intel Core i7-12700k</option>
+                <option value="i713">Intel Core i7-13700k</option>
+                <option value="i714">Intel Core i7-14700k</option>
+                <option value="i9">Intel Core i9-12900k</option>
+                <option value="i913">Intel Core i9-13900k</option>
+                <option value="i914">Intel Core i9-14900k</option>
+              </select>
+              <button class="btn btn-primary" onclick="compareCPU()">เปรียบเทียบ</button>
+            </div>
+
+            <div class="col-12" id="result"></div>
+            <div class="col-12">
+              <canvas id="cpuChart" width="400" height="200"></canvas>
+            </div>
+          </div>
+        </div>
+        </div>
+      </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <div class="row">
+
+                    <div class="col-lg-12 col-12 d-flex align-items-center mb-4 pb-2">
+                        <div>
+                            <img src="images/bubbles.png" class="logo img-fluid" alt="">
+                        </div>
+
+                        <ul class="footer-menu d-flex flex-wrap ms-5">
+                            <li class="footer-menu-item"><a href="about.html" class="footer-menu-link">About Us</a></li>
+
+                   
+
+                            <li class="footer-menu-item"><a href="contact.html" class="footer-menu-link">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-5 col-12 mb-4 mb-lg-0">
+                        <h5 class="site-footer-title mb-3">Recommend</h5>
+
+                        <ul class="footer-menu">
+                            <li class="footer-menu-item">
+                                <a href="services-detail.html" class="footer-menu-link">
+                                    <i class="bi-chevron-double-right footer-menu-link-icon me-2"></i>
+                                    INTEL CORE i3
+                                </a>
+                            </li>
+
+                            <li class="footer-menu-item">
+                                <a href="services-detail2.html" class="footer-menu-link">
+                                    <i class="bi-chevron-double-right footer-menu-link-icon me-2"></i>
+                                    INTEL CORE I5
+                                </a>
+                            </li>
+
+                            <li class="footer-menu-item">
+                                <a href="services-detail3.html" class="footer-menu-link">
+                                    <i class="bi-chevron-double-right footer-menu-link-icon me-2"></i>
+                                    INTEL CORE I7
+                                </a>
+                            </li>
+
+                            <li class="footer-menu-item">
+                                <a href="services-detail4.html" class="footer-menu-link">
+                                    <i class="bi-chevron-double-right footer-menu-link-icon me-2"></i>
+                                    INTEL CORE I9
+                                </a>
+                            </li>
+
+                           
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-12 mb-4 mb-lg-0 mb-md-0">
+                        <h5 class="site-footer-title mb-3">Office</h5>
+
+                        <p class="text-white d-flex mt-3 mb-2">
+                            <i class="bi-geo-alt-fill me-2"></i>
+                            Kamphaeng Phet Technical College
+                        </p>
+
+                        <p class="text-white d-flex mb-2">
+                            <i class="bi-telephone-fill me-2"></i>
+
+                            <a href="tel: 065-483-6093" class="site-footer-link">
+                                065-483-6093
+                            </a>
+                        </p>
+
+                        <p class="text-white d-flex">
+                            <i class="bi-envelope-fill me-2"></i>
+
+                            <a href="Dazai00025@gmail.com" class="site-footer-link">
+                                Dazai00025@gmail.com
+                            </a>
+                        </p>
+
+                        <ul class="social-icon mt-4">
+                            <li class="social-icon-item">
+                                <a href="#" class="social-icon-link button button--skoll">
+                                    <span></span>
+                                    <span class="bi-twitter"></span>
+                                </a>
+                            </li>
+
+                            <li class="social-icon-item">
+                                <a href="#" class="social-icon-link button button--skoll">
+                                    <span></span>
+                                    <span class="bi-facebook"></span>
+                                </a>
+                            </li>
+
+                            <li class="social-icon-item">
+                                <a href="#" class="social-icon-link button button--skoll">
+                                    <span></span>
+                                    <span class="bi-instagram"></span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 col-6 mt-3 mt-lg-0 mt-md-0">
+                        <div class="featured-block">
+                            <h5 class="text-white mb-3">Service Hours</h5>
+
+                            <strong class="d-block text-white mb-1">Mon - Fri</strong>
+
+                            <p class="text-white mb-3">8:00 AM - 5:30 PM</p>
+
+                            <strong class="d-block text-white mb-1">Sat</strong>
+
+                            <p class="text-white mb-0">6:00 AM - 2:30 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="site-footer-bottom">
+                <div class="container">
+                    <div class="row">
+
+                        <div class="col-lg-6 col-12">
+                            <p class="copyright-text mb-0">compareCPU © 2025</p>
+                        </div>
+                        
+                     
+                        
+                    </div>
+                </div>
+            </div>
+        </footer>
+    <script>
+      const cpuData = {
+        i3: { name: "Intel Core i3-12100f", cores: 4, threads: 8, speed: "3.3 GHz", price: 2790, use: "ใช้งานพื้นฐาน/เอกสาร", image: "https://www.jib.co.th/img_master/product/original/2022010508500650622_2.jpg" },
+        i313: { name: "Intel Core i3-13100", cores: 4, threads: 8, speed: "3.4 - 4.5 GHz", price: 4250, use: "ใช้งานพื้นฐาน/เอกสาร", image: "https://www.jib.co.th/img_master/product/original/2022122609291156966_2.jpg" },
+        i314: { name: "Intel Core i3-14100", cores: 4, threads: 8, speed: "3.5 - 4.7 GHz", price: 4090, use: "ใช้งานพื้นฐาน/เอกสาร", image: "https://www.jib.co.th/img_master/product/original/2024010615511864706_1.jpg" },
+        i5: { name: "Intel Core i5-12400f", cores: 6, threads: 12, speed: "2.5 GHz", price: 3550, use: "ทั่วไป/เกม", image: "https://www.jib.co.th/img_master/product/original/2022010509243450623_2.jpg" },
+        i513: { name: "Intel Core i5-13400f", cores: 14, threads: 20, speed: "2.6 - 5.3 GHz", price: 4950, use: "ทั่วไป/เกม", image: "https://www.jib.co.th/img_master/product/original/2022122610011856972_2.jpg" },
+        i514: { name: "Intel Core i5-14600k", cores: 10, threads: 16, speed: "2.5 - 4.6 GHz", price: 7990, use: "ทั่วไป/เกม", image: "https://www.jib.co.th/img_master/product/original/2023101615234563036_1.png" },
+        i7: { name: "Intel Core i7-12700K", cores: 12, threads: 20, speed: "3.6 GHz", price: 10400, use: "เกม/ทำงานหนัก", image: "https://www.jib.co.th/img_master/product/original/2021102715324149470_2.png" },
+        i713: { name: "Intel Core i7-13700K", cores: 16, threads: 24, speed: "3.4 - 5.4 GHz", price: 14900, use: "เกม/ทำงานหนัก", image: "https://www.jib.co.th/img_master/product/original/2022092909541955462_2.jpg" },
+        i714: { name: "Intel Core i7-14700K", cores: 20, threads: 28, speed: "2.5 - 5.6 GHz", price: 11600, use: "เกม/ทำงานหนัก", image: "https://www.jib.co.th/img_master/product/original/2023101615255663038_1.png" },
+        i9: { name: "Intel Core i9-12900k", cores: 16, threads: 24, speed: "3.2 GHz", price: 16400, use: "งานมืออาชีพ/ตัดต่อ", image: "https://www.jib.co.th/img_master/product/original/2021102715584049474_2.png" },
+        i913: { name: "Intel Core i9-13900k", cores: 24, threads: 32, speed: "2.2 - 5.8 GHz", price: 20400, use: "งานมืออาชีพ/ตัดต่อ", image: "https://www.jib.co.th/img_master/product/original/2022092910141755464_2.jpg" },
+        i914: { name: "Intel Core i9-14900k", cores: 24, threads: 32, speed: "2.4 - 6.0 GHz", price: 16900, use: "งานมืออาชีพ/ตัดต่อ", image: "https://www.jib.co.th/img_master/product/original/2023101615262063040_1.png" }
+    };
+
+      function compareCPU() {
+        const cpu1 = document.getElementById("cpu1").value;
+        const cpu2 = document.getElementById("cpu2").value;
+        const result = document.getElementById("result");
+
+        const c1 = cpuData[cpu1];
+        const c2 = cpuData[cpu2];
+
+        result.innerHTML = `
+          <div class="row text-center">
+            <div class="col-md-6 mb-4">
+              <img src="${c1.image}" class="img-fluid mb-3" alt="${c1.name}">
+              <h4>${c1.name}</h4>
+              <p><strong>คอร์/เธรด:</strong> ${c1.cores}/${c1.threads}</p>
+              <p><strong>ความเร็ว:</strong> ${c1.speed}</p>
+              <p><strong>ราคา:</strong> ${c1.price.toLocaleString()} บาท</p>
+              <p><strong>เหมาะกับ:</strong> ${c1.use}</p>
+            </div>
+            <div class="col-md-6 mb-4">
+              <img src="${c2.image}" class="img-fluid mb-3" alt="${c2.name}">
+              <h4>${c2.name}</h4>
+              <p><strong>คอร์/เธรด:</strong> ${c2.cores}/${c2.threads}</p>
+              <p><strong>ความเร็ว:</strong> ${c2.speed}</p>
+              <p><strong>ราคา:</strong> ${c2.price.toLocaleString()} บาท</p>
+              <p><strong>เหมาะกับ:</strong> ${c2.use}</p>
+            </div>
+          </div>
+          <div class="text-center">
+         
+          </div>`;
+
+        const ctx = document.getElementById('cpuChart').getContext('2d');
+        if (window.cpuChartInstance) window.cpuChartInstance.destroy();
+        window.cpuChartInstance = new Chart(ctx, {
+          type: 'bar',
+          data: {
+            labels: ['คอร์', 'เธรด', 'ราคา (พันบาท)'],
+            datasets: [
+              {
+                label: c1.name,
+                data: [c1.cores, c1.threads, c1.price / 1000],
+                backgroundColor: '#007aff'
+              },
+              {
+                label: c2.name,
+                data: [c2.cores, c2.threads, c2.price / 1000],
+                backgroundColor: '#999'
+              }
+            ]
+          },
+          options: {
+            responsive: true,
+            plugins: {
+              legend: { position: 'bottom' }
+            },
+            scales: {
+              y: { beginAtZero: true }
+            }
+          }
+        });
+      }
+    </script>
+        <!-- JAVASCRIPT FILES -->
+        <script src="js/jquery.min.js"></script>
+        <script src="js/bootstrap.min.js"></script>
+        <script src="js/jquery.backstretch.min.js"></script>
+        <script src="js/counter.js"></script>
+        <script src="js/countdown.js"></script>
+        <script src="js/init.js"></script>
+        <script src="js/modernizr.js"></script>
+        <script src="js/animated-headline.js"></script>
+        <script src="js/custom.js"></script>
+
+    </body>
+</html>
